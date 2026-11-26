@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#7CB342" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>زمینه | حدس معنایی</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="wave-container"></div>
+
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo-area">
+        <div class="logo-icon">✨</div>
+        <div>
+          <h1>زمینه</h1>
+          <p class="subtitle">حدس معنایی</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="theme-btn" class="icon-btn" title="تغییر تم">🌙</button>
+        <button id="new-game-btn" class="icon-btn" title="بازی جدید">🔄</button>
+      </div>
+    </header>
+
+    <!-- Stats -->
+    <div class="stats-bar">
+      <div class="stat">
+        <span id="guess-count" class="stat-value">0</span>
+        <span class="stat-label">حدس‌ها</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span id="best-rank" class="stat-value">—</span>
+        <span class="stat-label">بهترین</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span id="status" class="stat-value">در حال بازی</span>
+        <span class="stat-label">وضعیت</span>
+      </div>
+    </div>
+
+    <!-- Guesses List -->
+    <div id="guesses-list" class="guesses-list">
+      <div class="empty-state" id="empty-state">
+        <div class="empty-icon">🧠</div>
+        <h2>کلمه پنهان را پیدا کن</h2>
+        <p>هر کلمه‌ای حدس بزن.<br>هرچه رتبه کمتر، به جواب نزدیک‌تری.</p>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="input-area">
+      <div class="input-wrapper">
+        <input type="text" id="guess-input" placeholder="کلمه‌ای حدس بزن..." autocomplete="off" enterkeyhint="send" />
+        <button id="submit-btn" class="submit-btn">➤</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Win Modal -->
+  <div id="win-modal" class="modal hidden">
+    <div class="modal-content">
+      <div class="trophy">🏆</div>
+      <h2>آفرین!</h2>
+      <p>کلمه را پیدا کردی</p>
+      <div class="secret-word" id="secret-display"></div>
+      <div class="win-stats">
+        <span id="win-guesses"></span>
+      </div>
+      <div class="modal-actions">
+        <button id="close-win" class="btn-outline">بازگشت</button>
+        <button id="play-again" class="btn-primary">بازی جدید</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "زمینه - حدس معنایی",
+  "short_name": "زمینه",
+  "description": "بازی حدس کلمه بر اساس شباهت معنایی",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F1F8E9",
+  "theme_color": "#7CB342",
+  "orientation": "portrait",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
